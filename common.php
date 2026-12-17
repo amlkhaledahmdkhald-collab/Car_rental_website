@@ -14,7 +14,7 @@ function h($s) {
     return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8');
 }
 
-// Display query results as an HTML table.
+// Display query results as an HTML table..
 function table($data) {
     if (!$data) {
         echo '<p>No results.</p>';
